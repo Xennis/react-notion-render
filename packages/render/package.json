@@ -18,10 +18,10 @@
     "watch": "tsc --watch"
   },
   "dependencies": {
-    "@notionhq/client": "^5.32.0"
+    "@notionhq/client": "^5.35.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4"
   }
 }
